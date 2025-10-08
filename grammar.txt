@@ -1,0 +1,843 @@
+1 ADJP JJ PP
+2 ADJP JJR PP
+1 ADJP RB ADJP*
+1 ADJP RBS JJ
+1 ADJP* RB PP
+2 ADVP ADVP_RB PP
+4 ADVP NP RB
+1 ADVP RB PP
+1 FRAG ADVP_RB NP_NNP
+2 FRAG NP FRAG*
+1 FRAG NP INTJ_UH
+2 FRAG NP NP
+1 FRAG NP_NN FRAG*
+3 FRAG NP_NNP FRAG*
+5 FRAG NP_NNP PP
+1 FRAG PP FRAG*
+4 FRAG PP PP
+1 FRAG PP VP
+2 FRAG WHNP FRAG*
+1 FRAG WHNP PP
+2 FRAG X NP
+1 FRAG X NP_NNP
+2 FRAG X PP
+2 FRAG* NP FRAG*
+1 FRAG* NP NP
+1 FRAG* PP ADVP_RB
+1 FRAG* PP FRAG*
+1 FRAG* PP NP
+5 FRAG* PP PP
+1 FRAG* PP VP
+1 FRAG_NP CD NNS
+1 FRAG_NP DT NNS
+1 FRAG_NP JJ NNS
+1 FRAG_NP JJ NP*
+4 FRAG_NP JJS NN
+1 FRAG_NP JJS NNS
+2 FRAG_NP JJS NP*
+3 FRAG_NP NN NN
+1 FRAG_NP NN NNS
+4 FRAG_NP NN NP*
+2 FRAG_NP NNP NN
+23 FRAG_NP NP NP*
+6 FRAG_NP NP PP
+1 FRAG_NP NP VP_VBG
+4 FRAG_NP NP_NN NP*
+6 FRAG_NP NP_NN PP
+1 FRAG_NP NP_NNP NP*
+1 FRAG_NP NP_NNS ADJP
+35 FRAG_NP NP_NNS NP*
+7 FRAG_NP NP_NNS PP
+4 FRAG_PP IN NP
+1 FRAG_PP IN NP_NNP
+1 FRAG_VP VBG NP
+1 FRAG_VP VBG PP
+6 FRAG_VP VBG VP*
+1 FRAG_WHNP NP WHNP*
+1 FRAG_WHNP WHNP PP
+31 FRAG_WHNP WHNP WHNP*
+1 NP CC NP*
+2 NP CD CD
+10 NP CD NN
+2 NP CD NNS
+16 NP CD NP*
+21 NP CD RB
+5 NP DT JJ
+70 NP DT NN
+59 NP DT NNS
+58 NP DT NP*
+1 NP DT NX
+11 NP JJ NN
+3 NP JJ NNP
+5 NP JJ NNS
+9 NP JJ NP*
+8 NP JJS NN
+4 NP JJS NP*
+9 NP NN NN
+7 NP NN NNS
+12 NP NN NP*
+2 NP NNP JJ
+12 NP NNP NN
+133 NP NNP NNP
+1 NP NNP NNS
+32 NP NNP NP*
+2 NP NNP POS
+1 NP NP ADJP_JJ
+1 NP NP NNS
+2 NP NP NP
+80 NP NP NP*
+28 NP NP PP
+13 NP NP SBAR
+1 NP NP SBAR_S_VP
+4 NP NP VP
+1 NP NP_CD PP
+2 NP NP_DT PP
+5 NP NP_NN NP*
+1 NP NP_NN PP
+9 NP NP_NNP NP
+6 NP NP_NNP NP*
+5 NP NP_NNP NP_NNP
+13 NP NP_NNS NP*
+3 NP NP_NNS PP
+2 NP NP_NNS VP
+3 NP PDT NP*
+2 NP QP NN
+7 NP QP NNS
+1 NP QP NP*
+3 NP QP RB
+1 NP RB NP*
+1 NP WDT NNS
+1 NP* ADJP NN
+2 NP* ADVP_RB NP
+3 NP* CC NNP
+15 NP* CC NP
+4 NP* CC NP*
+1 NP* CC NP_NN
+4 NP* CC NP_NNP
+17 NP* CD CD
+3 NP* CD NN
+3 NP* CD NNS
+20 NP* CD NP*
+3 NP* CD RB
+3 NP* DT NNS
+1 NP* DT NP*
+10 NP* JJ NN
+1 NP* JJ NNS
+13 NP* JJ NP*
+7 NP* JJS NN
+1 NP* JJS NNS
+3 NP* JJS NP*
+25 NP* NN NN
+23 NP* NN NNS
+10 NP* NN NP*
+2 NP* NN SYM
+3 NP* NNP NN
+27 NP* NNP NNP
+5 NP* NNP NNS
+23 NP* NNP NP*
+1 NP* NNS PP
+1 NP* NNS QP
+1 NP* NP ADVP_RB
+2 NP* NP NP*
+2 NP* NP_NN NP*
+1 NP* PP ADJP
+1 NP* PP ADVP_RB
+6 NP* PP NP
+54 NP* PP NP*
+3 NP* PP NP_NN
+1 NP* PP NP_NNS
+108 NP* PP PP
+5 NP* PP SBAR
+10 NP* PP VP
+4 NP* RB RB
+1 NP* SBAR PP
+1 NP* SYM CD
+3 NP* SYM NP*
+3 NP* VP ADVP
+2 NP* VP SBAR
+1 NP* VP VP
+1 NP* X_JJ NNS
+1 NP* X_TO PP
+1 NX NN NN
+1 NX NX_NN NX*
+1 NX* CC NX
+1 PP IN ADJP_JJ
+197 PP IN NP
+11 PP IN NP_DT
+9 PP IN NP_NN
+239 PP IN NP_NNP
+1 PP IN NP_NNPS
+3 PP IN NP_NNS
+1 PP IN NP_PRP
+1 PP IN PP*
+1 PP NP PP*
+1 PP PP PP*
+1 PP TO INTJ_UH
+58 PP TO NP
+159 PP TO NP_NNP
+1 PP* CC PP
+1 PP* CC PP*
+1 PP* IN NP
+1 PP* IN S_VP_VBG
+1 QP CC JJR
+3 QP CD QP*
+2 QP IN QP*
+3 QP RB CD
+1 QP RB QP*
+4 QP RBR QP*
+4 QP* CD CD
+2 QP* CD QP*
+4 QP* IN CD
+1 QP* IN QP*
+1 QP* JJR QP*
+2 QP* JJS CD
+2 S ADVP_RB S*
+2 S ADVP_RB VP
+1 S INTJ_UH S*
+4 S INTJ_UH VP
+8 S NP VP
+1 S NP_NN VP
+1 S NP_NN VP_VBN
+1 S NP_NNP VP_VBZ
+1 S NP_PRP S*
+36 S NP_PRP VP
+2 S PP S*
+2 S S S*
+1 S* ADVP_RB VP
+2 S* CC S
+5 S* NP_PRP VP
+1 SBAR WHNP SQ
+1 SBAR WHNP_WDT S
+20 SBAR WHNP_WDT S_VP
+1 SBARQ PP SBARQ*
+1 SBARQ WHADVP_WRB SQ
+8 SBARQ WHNP SQ
+42 SBARQ WHNP SQ_VP
+5 SBARQ WHNP_WDT SQ
+6 SBARQ WHNP_WDT SQ_VP
+19 SBARQ WHNP_WHNP SQ
+20 SBARQ WHNP_WP SQ
+1 SBARQ* WHNP_WHNP SQ_VP
+1 SBAR_S_VP TO VP_VB
+1 SQ INTJ_UH SQ*
+4 SQ MD SQ*
+5 SQ VBP NP
+1 SQ VBP NP_NP_EX
+26 SQ VBP SQ*
+22 SQ VBZ NP
+2 SQ VBZ NP_PRP
+13 SQ VBZ SQ*
+1 SQ X SQ*
+1 SQ* MD SQ*
+1 SQ* NP ADJP_JJ
+2 SQ* NP NP
+1 SQ* NP PP
+2 SQ* NP SQ*
+9 SQ* NP VP
+4 SQ* NP VP_VB
+1 SQ* NP_DT NP
+1 SQ* NP_NN VP
+2 SQ* NP_NP_EX NP
+17 SQ* NP_NP_EX SQ*
+6 SQ* NP_PRP VP
+1 SQ* NP_PRP VP_VB
+17 SQ* PP PP
+2 SQ* PP SQ*
+1 SQ* VBZ SQ*
+1 SQ_VP VBP ADJP_JJ
+1 SQ_VP VBP ADVP_RB
+1 SQ_VP VBP ADVP_RBS
+4 SQ_VP VBP NP
+4 SQ_VP VBP NP_NN
+1 SQ_VP VBP NP_NNP
+1 SQ_VP VBP NP_NNS
+7 SQ_VP VBP PP
+1 SQ_VP VBP PP_IN
+1 SQ_VP VBP VP
+18 SQ_VP VBP VP*
+3 SQ_VP VBZ ADJP_JJ
+2 SQ_VP VBZ ADJP_JJR
+1 SQ_VP VBZ ADVP_RBS
+1 SQ_VP VBZ NP
+1 SQ_VP VBZ NP_NN
+2 SQ_VP VP VP*
+2 S_VP MD VP
+21 S_VP TO VP
+17 S_VP VB NP
+2 S_VP VB NP_NNS
+2 S_VP VB NP_PRP
+77 S_VP VB VP*
+1 S_VP VBP ADVP
+2 S_VP VBP NP
+2 S_VP VBP NP_NN
+2 S_VP VBP PP
+1 S_VP VBP VP*
+1 S_VP VBZ ADVP_RB
+1 S_VP VBZ NP
+1 S_VP VBZ NP_NN
+3 S_VP VBZ PP
+2 S_VP VBZ VP*
+2 S_VP VP VP*
+1 TOP ADJP_JJ PUNC
+28 TOP FRAG PUNC
+2 TOP FRAG_ADJP_JJ PUNC
+1 TOP FRAG_ADJP_JJS PUNC
+105 TOP FRAG_NP PUNC
+2 TOP FRAG_NP_NN PUNC
+1 TOP FRAG_NP_NNP PUNC
+5 TOP FRAG_PP PUNC
+8 TOP FRAG_VP PUNC
+33 TOP FRAG_WHNP PUNC
+2 TOP INTJ_UH PUNC
+3 TOP NP PUNC
+54 TOP S PUNC
+1 TOP SBAR PUNC
+102 TOP SBARQ PUNC
+21 TOP SQ PUNC
+98 TOP S_VP PUNC
+1 TOP X_SBARQ PUNC
+1 TOP X_S_VP PUNC
+19 VP MD VP
+1 VP TO VP
+15 VP VB NP
+7 VP VB NP_NN
+2 VP VB NP_NNP
+1 VP VB NP_NNS
+7 VP VB PP
+2 VP VB S
+13 VP VB S_VP
+20 VP VB VP*
+1 VP VBD NP
+6 VP VBG NP
+1 VP VBG NP_NNP
+15 VP VBG PP
+4 VP VBG VP*
+3 VP VBN PP
+1 VP VBP ADJP
+1 VP VBP FRAG
+17 VP VBP NP
+5 VP VBP PP
+8 VP VBP S_VP
+2 VP VBP VP*
+1 VP VBZ NP
+2 VP VBZ PP
+3 VP VP VP*
+1 VP* ADVP NP
+1 VP* ADVP_RB VP*
+7 VP* CC VP
+2 VP* NP INTJ_UH
+2 VP* NP PP
+5 VP* NP_NNP PP
+2 VP* NP_NNP VP*
+1 VP* NP_PRP ADVP
+77 VP* NP_PRP NP
+1 VP* NP_PRP PP
+3 VP* NP_PRP VP*
+1 VP* PP ADJP
+1 VP* PP ADVP
+2 VP* PP NP
+1 VP* PP NP_NN
+34 VP* PP PP
+11 VP* PP VP*
+1 VP* PRT_RP NP
+1 VP* RB VP
+1 VP* X_TO PP
+3 WHADJP WRB JJ
+3 WHNP WDT NN
+61 WHNP WDT NNS
+1 WHNP WHADJP NNS
+1 WHNP WHNP ADJP_JJ
+3 WHNP WHNP PP
+17 WHNP WHNP_WDT PP
+5 WHNP WRB RB
+32 WHNP* PP PP
+25 WHNP* PP WHNP*
+18 WHNP_WHNP WDT NNS
+2 WHNP_WHNP WHADJP NNS
+1 X VBZ NP_DT
+4 X WP IN
+1 X WRB IN
+1 X_SBARQ WHNP SQ_VP
+1 X_S_VP VB VP*
+1 ADJP_JJ Nonstop
+1 ADJP_JJ available
+1 ADJP_JJ extra
+3 ADJP_JJ last
+2 ADJP_JJ nonstop
+1 ADJP_JJ possible
+2 ADJP_JJR better
+1 ADVP_RB Anytime
+2 ADVP_RB Now
+2 ADVP_RB Only
+1 ADVP_RB actually
+1 ADVP_RB also
+4 ADVP_RB daily
+1 ADVP_RB first
+2 ADVP_RB here
+1 ADVP_RB home
+1 ADVP_RB last
+2 ADVP_RBS latest
+33 CC and
+1 CC either
+7 CC or
+1 CD Zero
+4 CD eight
+1 CD eighteen
+2 CD eleven
+6 CD fifty
+18 CD five
+2 CD forty
+3 CD four
+1 CD fourteen
+8 CD hundred
+7 CD nine
+1 CD nineteen
+2 CD oh
+26 CD one
+11 CD seven
+1 CD seventeen
+11 CD six
+11 CD ten
+11 CD thirty
+1 CD thousand
+2 CD three
+5 CD twelve
+2 CD twenty
+2 CD two
+1 CD zero
+4 DT All
+1 DT Any
+1 DT No
+4 DT The
+31 DT a
+10 DT all
+1 DT any
+1 DT each
+4 DT that
+124 DT the
+11 DT these
+5 DT this
+1 DT those
+2 FRAG_ADJP_JJ Nonstop
+1 FRAG_ADJP_JJS Cheapest
+1 FRAG_NP_NN Cost
+1 FRAG_NP_NN Tomorrow
+1 FRAG_NP_NNP Tuesday
+1 IN After
+5 IN From
+1 IN Of
+4 IN On
+3 IN With
+6 IN about
+16 IN after
+6 IN around
+1 IN as
+10 IN at
+13 IN before
+13 IN between
+3 IN by
+1 IN during
+5 IN for
+218 IN from
+49 IN in
+1 IN into
+39 IN of
+69 IN on
+7 IN than
+1 IN through
+3 IN via
+6 IN with
+1 IN within
+1 INTJ_UH Hi
+2 INTJ_UH Okay
+3 INTJ_UH Please
+2 INTJ_UH Thanks
+1 INTJ_UH oh
+1 INTJ_UH oops
+2 INTJ_UH please
+1 JJ Daily
+1 JJ Direct
+1 JJ Early
+2 JJ First
+2 JJ Last
+1 JJ Next
+2 JJ Round
+1 JJ direct
+1 JJ eighth
+1 JJ expensive
+10 JJ first
+1 JJ frequent
+1 JJ interested
+1 JJ last
+3 JJ many
+6 JJ next
+1 JJ ninth
+10 JJ nonstop
+2 JJ other
+15 JJ round
+1 JJ same
+1 JJ second
+1 JJ sixteenth
+3 JJR less
+1 JJR more
+13 JJS Cheapest
+1 JJS Earliest
+1 JJS Lowest
+3 JJS Shortest
+3 JJS cheapest
+3 JJS earliest
+4 JJS latest
+2 JJS least
+1 JJS longest
+1 JJS lowest
+10 MD 'd
+2 MD Can
+1 MD could
+4 MD should
+9 MD would
+1 NN Business
+3 NN Coach
+3 NN Flight
+3 NN Ground
+1 NN Morning
+2 NN Return
+1 NN Weekday
+1 NN abbreviation
+8 NN afternoon
+2 NN aircraft
+5 NN airfare
+2 NN airline
+2 NN business
+1 NN capacity
+14 NN class
+2 NN coach
+2 NN code
+2 NN cost
+3 NN day
+6 NN dinner
+1 NN discount
+11 NN evening
+19 NN fare
+75 NN flight
+1 NN flyer
+1 NN friend
+5 NN ground
+1 NN kind
+1 NN layover
+2 NN leg
+2 NN lunch
+1 NN meal
+17 NN morning
+2 NN night
+2 NN nonstop
+2 NN noon
+5 NN number
+2 NN one
+11 NN price
+2 NN reservation
+1 NN restriction
+2 NN return
+1 NN seating
+1 NN snack
+7 NN stop
+1 NN stopover
+1 NN ticket
+2 NN time
+1 NN today
+3 NN tomorrow
+7 NN transportation
+17 NN trip
+2 NN type
+8 NN way
+10 NNP A
+3 NNP Air
+17 NNP Airlines
+10 NNP American
+11 NNP Angeles
+3 NNP Beach
+6 NNP C
+1 NNP Carolina
+1 NNP Cincinnati
+29 NNP City
+2 NNP Cleveland
+4 NNP County
+5 NNP D
+1 NNP Delta
+8 NNP Diego
+1 NNP Dulles
+6 NNP F
+15 NNP Francisco
+3 NNP Friday
+3 NNP Guardia
+2 NNP International
+4 NNP J
+4 NNP Jersey
+7 NNP Jose
+2 NNP July
+1 NNP June
+4 NNP K
+14 NNP Kansas
+3 NNP La
+6 NNP Lake
+24 NNP Las
+3 NNP Long
+11 NNP Los
+3 NNP Louis
+1 NNP Milwaukee
+5 NNP Monday
+2 NNP N
+25 NNP New
+1 NNP Newark
+1 NNP North
+1 NNP O
+2 NNP Ohio
+1 NNP Ontario
+1 NNP Orlando
+1 NNP P
+2 NNP Paul
+3 NNP Petersburg
+3 NNP S
+8 NNP Saint
+6 NNP Salt
+30 NNP San
+1 NNP Saturday
+4 NNP Southwest
+2 NNP Sunday
+4 NNP T
+1 NNP Tampa
+6 NNP Thursday
+1 NNP Tuesday
+4 NNP U
+6 NNP United
+24 NNP Vegas
+6 NNP W
+4 NNP Wednesday
+4 NNP Westchester
+21 NNP York
+3 NNS airlines
+2 NNS codes
+1 NNS details
+4 NNS dollars
+15 NNS fares
+156 NNS flights
+1 NNS friends
+4 NNS hours
+4 NNS meals
+5 NNS minutes
+1 NNS mornings
+3 NNS numbers
+2 NNS ones
+1 NNS restrictions
+2 NNS stopovers
+4 NNS stops
+1 NNS tickets
+1 NP_CD one
+1 NP_DT Any
+1 NP_DT any
+8 NP_DT these
+1 NP_DT this
+4 NP_DT those
+2 NP_NN Airline
+1 NP_NN Departure
+4 NP_NN Flight
+7 NP_NN Price
+1 NP_NN aircraft
+1 NP_NN airplane
+14 NP_NN dinner
+3 NP_NN flight
+3 NP_NN lunch
+6 NP_NN noon
+1 NP_NN price
+1 NP_NN stay
+1 NP_NN today
+6 NP_NN tomorrow
+1 NP_NNP Alaska
+2 NP_NNP American
+1 NP_NNP Arrival
+6 NP_NNP Atlanta
+19 NP_NNP Baltimore
+6 NP_NNP Boston
+6 NP_NNP Burbank
+1 NP_NNP California
+9 NP_NNP Charlotte
+9 NP_NNP Chicago
+9 NP_NNP Cincinnati
+27 NP_NNP Cleveland
+10 NP_NNP Columbus
+1 NP_NNP Continental
+14 NP_NNP Dallas
+1 NP_NNP Delta
+15 NP_NNP Denver
+6 NP_NNP Detroit
+1 NP_NNP Dulles
+1 NP_NNP Florida
+9 NP_NNP Friday
+16 NP_NNP Houston
+11 NP_NNP Indianapolis
+3 NP_NNP July
+14 NP_NNP Memphis
+15 NP_NNP Miami
+1 NP_NNP Michigan
+19 NP_NNP Milwaukee
+10 NP_NNP Minneapolis
+5 NP_NNP Monday
+8 NP_NNP Montreal
+17 NP_NNP Nashville
+28 NP_NNP Newark
+7 NP_NNP Oakland
+6 NP_NNP Ontario
+14 NP_NNP Orlando
+8 NP_NNP Philadelphia
+19 NP_NNP Phoenix
+12 NP_NNP Pittsburgh
+7 NP_NNP Saturday
+6 NP_NNP Seattle
+8 NP_NNP Sunday
+10 NP_NNP Tacoma
+14 NP_NNP Tampa
+1 NP_NNP Tennessee
+4 NP_NNP Thursday
+10 NP_NNP Toronto
+4 NP_NNP Tuesday
+8 NP_NNP Washington
+11 NP_NNP Wednesday
+1 NP_NNP Westchester
+1 NP_NNPS Wednesdays
+2 NP_NNS Airports
+2 NP_NNS Fares
+41 NP_NNS Flights
+1 NP_NNS Wednesdays
+1 NP_NNS costs
+1 NP_NNS fares
+16 NP_NNS flights
+1 NP_NNS meals
+1 NP_NNS stops
+3 NP_NNS weekdays
+20 NP_NP_EX there
+44 NP_PRP I
+2 NP_PRP it
+82 NP_PRP me
+1 NP_PRP them
+1 NP_PRP they
+6 NP_PRP you
+1 NX_NN aircraft
+3 PDT all
+2 POS 's
+1 PP_IN from
+1 PRT_RP out
+346 PUNC .
+123 PUNC ?
+8 RB a.m
+4 RB apart
+3 RB around
+1 RB as
+1 RB back
+1 RB early
+5 RB much
+1 RB no
+1 RB not
+5 RB o'clock
+1 RB only
+22 RB p.m
+4 RBR less
+1 RBS least
+1 SYM A
+1 SYM D
+1 SYM H
+1 SYM P
+1 SYM Q
+1 SYM slash
+1 S_VP_VBG arriving
+241 TO to
+1 VB Book
+1 VB Display
+3 VB Explain
+1 VB Give
+3 VB List
+86 VB Show
+1 VB Tell
+2 VB Thank
+4 VB arrive
+2 VB be
+1 VB cancel
+1 VB display
+2 VB find
+5 VB fly
+1 VB get
+2 VB go
+5 VB have
+1 VB know
+4 VB leave
+17 VB like
+4 VB list
+1 VB make
+2 VB return
+7 VB serve
+3 VB show
+1 VB stop
+3 VB travel
+2 VB visit
+1 VBD meant
+1 VBG Arriving
+2 VBG Departing
+4 VBG Leaving
+1 VBG Traveling
+12 VBG arriving
+3 VBG departing
+9 VBG leaving
+1 VBG living
+1 VBG making
+2 VBN served
+1 VBN used
+1 VBP 'm
+1 VBP 're
+1 VBP Are
+4 VBP Do
+1 VBP accept
+1 VBP am
+27 VBP are
+4 VBP arrive
+7 VBP depart
+5 VBP do
+2 VBP fly
+9 VBP go
+7 VBP have
+11 VBP leave
+2 VBP make
+1 VBP mean
+16 VBP need
+1 VBP plan
+1 VBP prefer
+5 VBP serve
+4 VBP stop
+3 VBP want
+7 VBZ Does
+7 VBZ Is
+2 VBZ arrives
+1 VBZ departs
+1 VBZ goes
+1 VBZ has
+31 VBZ is
+4 VBZ leaves
+2 VBZ lives
+2 VBZ serves
+3 VP_VB cost
+1 VP_VB leave
+1 VP_VB stop
+1 VP_VB use
+1 VP_VBG returning
+1 VP_VBN served
+1 VP_VBZ has
+76 WDT What
+5 WDT Which
+1 WDT what
+1 WDT which
+1 WHADVP_WRB Where
+28 WHNP_WDT Which
+21 WHNP_WDT that
+20 WHNP_WP What
+3 WP What
+1 WP what
+9 WRB How
+1 X_JJ nonstop
+2 X_TO to
