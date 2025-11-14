@@ -157,8 +157,8 @@ import sys
 import collections
 import nltk
 from utils import read_pos_file
-from part1 import BiLSTMTagger
-from part2 import build_grammar
+from mmashigonlp.part1 import BiLSTMTagger
+from mmashigonlp.part2 import build_grammar
 """You should not need any other imports, but you may import anything that helps."""
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
